@@ -1,0 +1,11 @@
+[[redirects]]
+  from = "/api/dex/*"
+  to = "https://api.dexscreener.com/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/bird/*"
+  to = "https://public-api.birdeye.so/:splat"
+  status = 200
+  force = true
